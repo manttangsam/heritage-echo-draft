@@ -230,6 +230,12 @@ section[id],header[id]{scroll-margin-top:70px}
 .adv video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 10px 30px rgba(74,44,62,.14)}
 .adv figcaption{margin-top:10px;font-size:15px;color:#6f5f67;text-align:center}
 .adv h3{color:var(--plum);font-size:22px;margin:0 0 12px;text-align:center}
+.adv2t{margin:52px 0 0;text-align:center;color:var(--plum);font-size:26px}
+.adv2{display:grid;grid-template-columns:1fr;gap:28px;margin-top:22px}
+.adv2 .adv{max-width:none;margin:0}
+.adv2 .adv h3{font-size:20px}
+@media(min-width:860px){.adv2{grid-template-columns:1fr 1fr;gap:24px}}
+.advcap{margin-top:12px;font-size:15px;color:#6f5f67;text-align:center}
 </style>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIgNzgiPjxwYXRoIGQ9Ik02MCAzOCBDNTQgOCAxNiA4IDIyIDM2IEMyNiA1OCA1MCA1MiA2MCAzOFoiIGZpbGw9IiNFMjYwM0YiLz48cGF0aCBkPSJNNjAgMzggQzY2IDggMTA0IDggOTggMzYgQzk0IDU4IDcwIDUyIDYwIDM4WiIgZmlsbD0iI0ZGQjgzMCIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iMzgiIHI9IjEzIiBmaWxsPSIjNEEyQzNFIi8+PHBhdGggZD0iTTU2LjUgMzEuNSBMNjcgMzggTDU2LjUgNDQuNVoiIGZpbGw9IiNGRkYxRTAiLz48cGF0aCBkPSJNNTQgNDkgTDQ0IDcwIEw1NSA2NSBMNjAgNzIgTDYxIDUxWiIgZmlsbD0iI0UyNjAzRiIvPjxwYXRoIGQ9Ik02NiA0OSBMNzYgNzAgTDY1IDY1IEw2MCA3MiBMNTkgNTFaIiBmaWxsPSIjRkZCODMwIi8+PC9zdmc+">
 </head>
@@ -328,7 +334,12 @@ section[id],header[id]{scroll-margin-top:70px}
     <div class="step rv d3"><b>4</b><h3>제작</h3><p>말씀을 이야기로 엮고 옛 사진을 정리합니다.</p></div>
     <div class="step rv d3"><b>5</b><h3>가족 시사</h3><p>함께 보시고 고친 뒤 전달합니다.</p></div>
   </div>
-  <figure class="adv rv" style="margin-top:44px"><h3>완성된 영상은 가족이 함께 봅니다</h3><video controls playsinline preload="none" poster="video/ad-family.jpg" src="video/ad-family.mp4"></video><figcaption>AI로 만든 연출 영상이며 등장인물은 가상 인물입니다</figcaption></figure>
+  <h3 class="adv2t rv">완성된 영상, 함께 보며 추억을 나눠 보세요</h3>
+  <div class="adv2">
+    <figure class="adv rv"><h3>가족끼리 오붓하게</h3><video controls playsinline preload="none" poster="video/ad-family.jpg" src="video/ad-family.mp4"></video></figure>
+    <figure class="adv rv d1"><h3>생전 감사 파티에서 가까운 분들과</h3><video controls playsinline preload="none" poster="video/ad-party.jpg" src="video/ad-party.mp4"></video></figure>
+  </div>
+  <p class="advcap">두 영상 모두 AI로 만든 연출 영상이며 등장인물은 가상 인물입니다</p>
 </div></section>
 
 <section id="sample" style="background:#fff"><div class="wrap">
