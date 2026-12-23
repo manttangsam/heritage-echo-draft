@@ -45,7 +45,7 @@ nav a.tel{font-weight:800;color:var(--plum);text-decoration:none;font-size:17px}
 
 /* hero */
 .hero{min-height:100vh;background:radial-gradient(110% 90% at 80% 10%,#FFE29A 0,#FFD0A8 38%,#FFF1E0 80%);color:var(--plum);display:flex;align-items:center;overflow:hidden;padding:120px 0 90px}
-.hero canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.75}
+.hero canvas{position:absolute;left:0;right:0;bottom:14px;width:100%;height:110px;opacity:.75;pointer-events:none}
 .hero .in{position:relative;z-index:2;width:100%}
 .hero .pill{display:inline-block;border:1px solid rgba(74,44,62,.25);background:rgba(255,255,255,.6);color:var(--plum);font-size:14px;padding:6px 16px;border-radius:99px;margin-bottom:24px;letter-spacing:.04em}
 .hero .lead{color:#5a4650;margin-top:18px;font-size:clamp(18px,2.5vw,22px);max-width:640px}
@@ -236,6 +236,8 @@ section[id],header[id]{scroll-margin-top:70px}
 .adv2 .adv h3{font-size:20px}
 @media(min-width:860px){.adv2{grid-template-columns:1fr 1fr;gap:24px}}
 .advcap{margin-top:12px;font-size:15px;color:#6f5f67;text-align:center}
+/* 12/24 파형은 첫 화면 맨 아래 띠에서만 */
+.hero{position:relative;padding-bottom:150px!important}
 </style>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIgNzgiPjxwYXRoIGQ9Ik02MCAzOCBDNTQgOCAxNiA4IDIyIDM2IEMyNiA1OCA1MCA1MiA2MCAzOFoiIGZpbGw9IiNFMjYwM0YiLz48cGF0aCBkPSJNNjAgMzggQzY2IDggMTA0IDggOTggMzYgQzk0IDU4IDcwIDUyIDYwIDM4WiIgZmlsbD0iI0ZGQjgzMCIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iMzgiIHI9IjEzIiBmaWxsPSIjNEEyQzNFIi8+PHBhdGggZD0iTTU2LjUgMzEuNSBMNjcgMzggTDU2LjUgNDQuNVoiIGZpbGw9IiNGRkYxRTAiLz48cGF0aCBkPSJNNTQgNDkgTDQ0IDcwIEw1NSA2NSBMNjAgNzIgTDYxIDUxWiIgZmlsbD0iI0UyNjAzRiIvPjxwYXRoIGQ9Ik02NiA0OSBMNzYgNzAgTDY1IDY1IEw2MCA3MiBMNTkgNTFaIiBmaWxsPSIjRkZCODMwIi8+PC9zdmc+">
 </head>
@@ -529,7 +531,7 @@ section[id],header[id]{scroll-margin-top:70px}
  addEventListener('pointermove',function(e){mx=e.clientX/innerWidth;my=e.clientY/innerHeight},{passive:true});
  function draw(t){
   t/=1000;cx.clearRect(0,0,W,H);
-  var N=Math.floor(W/14),base=H*.88,g=cx.createLinearGradient(0,0,W,0);
+  var N=Math.floor(W/14),base=H*.5,k=H/150,g=cx.createLinearGradient(0,0,W,0);
   g.addColorStop(0,'rgba(226,96,63,0)');g.addColorStop(.25,'rgba(226,96,63,.55)');g.addColorStop(.75,'rgba(255,184,48,.8)');g.addColorStop(1,'rgba(255,184,48,0)');
   cx.fillStyle=g;
   for(var i=0;i<N;i++){
@@ -537,7 +539,7 @@ section[id],header[id]{scroll-margin-top:70px}
    var env=Math.sin(u*Math.PI);                         // 가운데가 크고 양끝은 작게
    var focus=Math.exp(-Math.pow((u-mx)*3.2,2));         // 마우스 위치에서 소리가 커짐
    var a=(Math.sin(t*1.6+i*.35)+Math.sin(t*.9+i*.12)*.8+Math.sin(t*2.7+i*.8)*.4)/2.2;
-   var h=(10+Math.abs(a)*84*env+focus*54*(1-my*.4))*(reduce?.6:1);
+   var h=(10+Math.abs(a)*84*env+focus*54*(1-my*.4))*(reduce?.6:1)*k;
    var w=5; cx.beginPath(); if(cx.roundRect)cx.roundRect(x-w/2,base-h/2,w,h,3);else cx.rect(x-w/2,base-h/2,w,h); cx.fill();
   }
   if(!reduce)requestAnimationFrame(draw)
