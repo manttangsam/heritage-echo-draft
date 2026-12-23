@@ -224,6 +224,12 @@ nav .menu{display:none}
 @media(min-width:1040px){nav .menu{display:flex;gap:26px}nav .menu a{color:var(--plum);text-decoration:none;font-weight:700;font-size:16px;padding:8px 2px;border-bottom:3px solid transparent}nav .menu a:hover,nav .menu a:focus-visible{border-bottom-color:var(--gold)}}
 section[id],header[id]{scroll-margin-top:70px}
 .hero h1 em{font-style:normal;color:var(--berry);background:linear-gradient(transparent 80%,#FFD66B 80%,#FFD66B 94%,transparent 94%);padding:0 2px}
+
+/* 12/24 광고 영상(가상 인물, AI 연출) */
+.adv{max-width:780px;margin:28px auto 0}
+.adv video{display:block;width:100%;aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 10px 30px rgba(74,44,62,.14)}
+.adv figcaption{margin-top:10px;font-size:15px;color:#6f5f67;text-align:center}
+.adv h3{color:var(--plum);font-size:22px;margin:0 0 12px;text-align:center}
 </style>
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIgNzgiPjxwYXRoIGQ9Ik02MCAzOCBDNTQgOCAxNiA4IDIyIDM2IEMyNiA1OCA1MCA1MiA2MCAzOFoiIGZpbGw9IiNFMjYwM0YiLz48cGF0aCBkPSJNNjAgMzggQzY2IDggMTA0IDggOTggMzYgQzk0IDU4IDcwIDUyIDYwIDM4WiIgZmlsbD0iI0ZGQjgzMCIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iMzgiIHI9IjEzIiBmaWxsPSIjNEEyQzNFIi8+PHBhdGggZD0iTTU2LjUgMzEuNSBMNjcgMzggTDU2LjUgNDQuNVoiIGZpbGw9IiNGRkYxRTAiLz48cGF0aCBkPSJNNTQgNDkgTDQ0IDcwIEw1NSA2NSBMNjAgNzIgTDYxIDUxWiIgZmlsbD0iI0UyNjAzRiIvPjxwYXRoIGQ9Ik02NiA0OSBMNzYgNzAgTDY1IDY1IEw2MCA3MiBMNTkgNTFaIiBmaWxsPSIjRkZCODMwIi8+PC9zdmc+">
 </head>
@@ -286,6 +292,7 @@ section[id],header[id]{scroll-margin-top:70px}
   <div class="eyebrow">A DAY OF SHOOTING</div>
   <h2 class="rv">촬영하는 날은 이렇게 흘러갑니다</h2>
   <p class="lead">어르신의 컨디션이 먼저입니다. 서두르지 않습니다.</p>
+  <figure class="adv rv"><video controls playsinline preload="none" poster="video/ad-interview.jpg" src="video/ad-interview.mp4"></video><figcaption>이런 모습으로 찍습니다 · AI로 만든 연출 영상이며 등장인물은 가상 인물입니다</figcaption></figure>
   <div class="tl" id="tl"><div class="prog" id="tlp"></div>
     <div class="it"><time>08:30</time><h3>도착, 세팅</h3><p>카메라 두 대와 마이크를 조용히 설치합니다. 약 드시는 시간, 앉기 편한 의자부터 확인합니다.</p></div>
     <div class="it"><time>09:00</time><h3>카메라 끄고 먼저 대화</h3><p>15분은 그냥 수다입니다. 녹화 버튼은 어르신이 편해지신 뒤에 누릅니다.</p></div>
@@ -321,6 +328,7 @@ section[id],header[id]{scroll-margin-top:70px}
     <div class="step rv d3"><b>4</b><h3>제작</h3><p>말씀을 이야기로 엮고 옛 사진을 정리합니다.</p></div>
     <div class="step rv d3"><b>5</b><h3>가족 시사</h3><p>함께 보시고 고친 뒤 전달합니다.</p></div>
   </div>
+  <figure class="adv rv" style="margin-top:44px"><h3>완성된 영상은 가족이 함께 봅니다</h3><video controls playsinline preload="none" poster="video/ad-family.jpg" src="video/ad-family.mp4"></video><figcaption>AI로 만든 연출 영상이며 등장인물은 가상 인물입니다</figcaption></figure>
 </div></section>
 
 <section id="sample" style="background:#fff"><div class="wrap">
