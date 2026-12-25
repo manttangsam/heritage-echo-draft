@@ -400,9 +400,9 @@ section[id],header[id]{scroll-margin-top:70px}
       <h4>② 촬영 지역</h4>
       <select id="reg">
         <option value="0">고양·파주·김포·서울·인천 (출장비 없음)</option>
-        <option value="25">경기 외곽·충청·강원 영서 (+25)</option>
-        <option value="50">영남·호남·강원 영동 — 1박 2일 (+50)</option>
-        <option value="100">제주 (+100)</option>
+        <option value="10">경기 외곽·충청·강원 영서 (+10)</option>
+        <option value="20">영남·호남·강원 영동 (+20)</option>
+        <option value="-1">제주·섬 지역 (별도 견적)</option>
       </select>
       <h4>③ 더하고 싶은 것</h4>
       <label class="opt"><input type="checkbox" value="60" data-n="가족 타임캡슐">가족 타임캡슐 (5~10분, 봉인 USB)<span class="p">+60만</span></label>
@@ -439,13 +439,13 @@ section[id],header[id]{scroll-margin-top:70px}
 <section style="background:#fff"><div class="wrap">
   <div class="eyebrow">AREA</div>
   <h2 class="rv">어디든 찾아갑니다</h2>
-  <p class="lead">고양·파주·김포·서울·인천은 출장비가 없습니다. 그 밖의 지역은 이동 거리에 따라 추가금이 있습니다.</p>
+  <p class="lead">고양·파주·김포·서울·인천은 출장비가 없습니다. 그 밖의 지역은 기름값·통행료 같은 실비만 받습니다. 이동하는 시간은 저희가 감당합니다.</p>
   <table>
-    <tr><th>권역</th><th>지역</th><th>추가금 (방문 1회·촬영팀 2인)</th></tr>
+    <tr><th>권역</th><th>지역</th><th>출장비 (방문 1회)</th></tr>
     <tr><td>기본</td><td>고양·파주·김포·서울·인천</td><td>없음</td></tr>
-    <tr><td>근거리 지방</td><td>경기 외곽·충청·강원 영서</td><td>25만원</td></tr>
-    <tr><td>원거리 지방</td><td>영남·호남·강원 영동 (1박 2일)</td><td>50만원</td></tr>
-    <tr><td>제주</td><td>제주도</td><td>100만원</td></tr>
+    <tr><td>근거리 지방</td><td>경기 외곽·충청·강원 영서</td><td>10만원</td></tr>
+    <tr><td>원거리 지방</td><td>영남·호남·강원 영동</td><td>20만원</td></tr>
+    <tr><td>제주·섬 지역</td><td>제주도, 차로 바로 가기 어려운 섬</td><td>별도 견적</td></tr>
   </table>
   <p style="margin-top:14px;font-size:15.5px;color:#7d6a72">※ 시안 가격입니다. 지방은 하루에 세션을 모아 한 번 방문으로 끝내도록 일정을 짭니다.</p>
 </div></section>
@@ -512,7 +512,7 @@ section[id],header[id]{scroll-margin-top:70px}
   </div>
   <form class="form" onsubmit="return false">
     <div class="row"><div><label>신청하시는 분 성함</label><input placeholder="예) 김지은"></div><div><label>연락처</label><input placeholder="010-0000-0000"></div></div>
-    <div class="row"><div><label>어르신 연세</label><select><option>60대</option><option>70대</option><option>80대</option><option>90대 이상</option></select></div><div><label>촬영 지역</label><select><option>고양·파주·김포·서울·인천</option><option>경기 외곽·충청·강원</option><option>영남·호남</option><option>제주</option></select></div></div>
+    <div class="row"><div><label>어르신 연세</label><select><option>60대</option><option>70대</option><option>80대</option><option>90대 이상</option></select></div><div><label>촬영 지역</label><select><option>고양·파주·김포·서울·인천</option><option>경기 외곽·충청·강원 영서</option><option>영남·호남·강원 영동</option><option>제주·섬 지역</option></select></div></div>
     <div class="cta"><button class="btn dark">상담 신청하기</button></div>
     <p style="margin-top:14px;font-size:15px;color:#7d6a72">※ 시안입니다. 실제로는 구글 폼으로 연결합니다. 개인정보는 상담 목적으로만 쓰고 상담 후 파기합니다.</p>
   </form>
@@ -600,14 +600,14 @@ section[id],header[id]{scroll-margin-top:70px}
  function won(n){return n.toLocaleString('ko-KR')+'만원'}
  function calc(){
   var p=+document.querySelector('input[name=prod]:checked').value,base=PR[p][mode],lines=[[NM[p]+(mode?' (정가)':' (1차 한정)'),base]],sum=base;
-  var r=document.getElementById('reg'),rv=+r.value;if(rv){lines.push(['출장 추가금 · '+r.options[r.selectedIndex].text.split(' (')[0],rv]);sum+=rv}
+  var r=document.getElementById('reg'),rv=+r.value,rn=r.options[r.selectedIndex].text.split(' (')[0];if(rv>0){lines.push(['출장비 · '+rn,rv]);sum+=rv}else if(rv<0){lines.push(['출장비 · '+rn,'별도 견적'])}
   var secretIncl=(p===2);
   document.querySelectorAll('.calc input[type=checkbox]:checked').forEach(function(c){
    if(c.dataset.n==='가족 타임캡슐'&&secretIncl)return;
    lines.push([c.dataset.n,+c.value]);sum+=+c.value});
   if(secretIncl)lines.push(['가족 타임캡슐 (포함)',0]);
-  document.getElementById('sum').textContent=won(sum);
-  document.getElementById('lines').innerHTML=lines.map(function(l){return '<div class="row"><span>'+l[0]+'</span><b>'+(l[1]?won(l[1]):'포함')+'</b></div>'}).join('');
+  document.getElementById('sum').textContent=won(sum)+(rv<0?' + 출장비':'');
+  document.getElementById('lines').innerHTML=lines.map(function(l){return '<div class="row"><span>'+l[0]+'</span><b>'+(typeof l[1]==='string'?l[1]:(l[1]?won(l[1]):'포함'))+'</b></div>'}).join('');
   document.querySelectorAll('.calc label.opt').forEach(function(l){var i=l.querySelector('input');l.classList.toggle('sel',i.checked)});
   document.querySelectorAll('[data-pr]').forEach(function(s){s.textContent=won(PR[+s.dataset.pr][mode])});
  }
