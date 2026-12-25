@@ -365,7 +365,7 @@ section[id],header[id]{scroll-margin-top:70px}
   <div class="samples">
     <div class="sample rv"><div class="v">샘플 영상 1 (시범 촬영 후)</div><div class="t"><b>자녀 셋을 키운 어머니의 40분</b><span>5분 샘플</span></div></div>
     <div class="sample rv d1"><div class="v">샘플 영상 2</div><div class="t"><b>그 시절로 돌아가고 싶으세요?</b><span>1분 모음</span></div></div>
-    <div class="sample rv d2"><div class="v">샘플 영상 3</div><div class="t"><b>아버지의 첫 월급</b><span>5분 샘플</span></div></div>
+    <div class="sample rv d2"><div class="v">샘플 영상 3</div><div class="t"><b>아버지의 청년 시절</b><span>5분 샘플</span></div></div>
   </div>
   <div class="note">⚠ 시안 단계입니다. 시범 촬영(2027년 1월) 뒤 공개 동의를 받은 영상으로 채웁니다. 샘플이 없으면 이 구역은 열지 않습니다.</div>
 </div></section>
@@ -573,7 +573,7 @@ section[id],header[id]{scroll-margin-top:70px}
  onS();
 
  // ---------- 헤드라인 질문 회전 ----------
- var RQ=['엄마는 누구의 딸이었을까요?','아버지의 첫 월급은 어디로 갔을까요?','그 사진 다음에는 무슨 일이 있었나요?','그 손이 차린 밥상을 기억합니다. 이제 그 손의 이야기를 듣습니다.','엄마 목소리로 듣고 싶어서.'],ri=0,rot=document.getElementById('rot');
+ var RQ=['엄마는 누구의 딸이었을까요?','아버지는 어떤 청년이었을까요?','그 사진 다음에는 무슨 일이 있었나요?','그 손이 차린 밥상을 기억합니다. 이제 그 손의 이야기를 듣습니다.','엄마 목소리로 듣고 싶어서.'],ri=0,rot=document.getElementById('rot');
  rot.textContent=RQ[0];
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(function(){rot.classList.add('out');setTimeout(function(){ri=(ri+1)%RQ.length;rot.textContent=RQ[ri];rot.classList.remove('out')},600)},4200);
 
