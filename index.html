@@ -428,9 +428,9 @@ section[id],header[id]{scroll-margin-top:70px}
   <div class="lock rv">
     <div class="eyebrow">TIME CAPSULE</div>
     <h3>가족 타임캡슐</h3>
-    <p>살아 계실 때만 할 수 있는 한마디가 있습니다. 가족에게 남기는 5~10분의 영상을 따로 찍어, <b>작은 보물 상자에 담아 밀랍으로 봉인해 드립니다.</b> 옛 편지를 봉하던 그 방식입니다. 한 번 열면 밀랍이 깨져서, 열어 본 적이 있는지 누구나 알 수 있습니다. 누구에게, 언제 열어 보게 할지는 어르신이 직접 정하십니다.</p>
-    <div class="vault"><span>🎁 작은 보물 상자에 담아</span><span>🔖 열면 깨지는 밀랍 봉인</span><span>🤐 가족 외 비공개</span><span>🗑 타임캡슐 원본은 납품 확인 후 바로 삭제</span></div>
-    <details class="warn"><summary>⚖ 이 영상은 법적 유언이 아닙니다 · 자세히</summary><p>가족에게 남기는 개인 메시지입니다. 재산 분배 등 법적 효력이 필요하면 법무사·변호사와 유언을 따로 준비하셔야 합니다. 기억의 예식은 제작과 전달까지를 책임집니다. 영상은 USB에 담아 작은 보물 상자에 넣고, 열면 깨지는 밀랍으로 봉해서 드립니다. 열어 볼 날짜는 상자에 적어 드립니다. 보관과 개봉은 가족이 직접 합니다. 사후 전달·영구 보관은 약속하지 않습니다.</p></details>
+    <p>살아 계실 때만 할 수 있는 한마디가 있습니다. 가족에게 남기는 5~10분의 영상을 따로 찍어, <b>작은 나무 상자에 담아 밀랍으로 봉인해 드립니다.</b> 옛 편지를 봉하던 그 방식입니다. 한 번 열면 밀랍이 깨져서, 열어 본 적이 있는지 누구나 알 수 있습니다. 누구에게, 언제 열어 보게 할지는 어르신이 직접 정하십니다.</p>
+    <div class="vault"><span>🎁 작은 나무 상자에 담아</span><span>🔖 열면 깨지는 밀랍 봉인</span><span>🤐 가족 외 비공개</span><span>🗑 타임캡슐 원본은 납품 확인 후 바로 삭제</span></div>
+    <details class="warn"><summary>⚖ 이 영상은 법적 유언이 아닙니다 · 자세히</summary><p>가족에게 남기는 개인 메시지입니다. 재산 분배 등 법적 효력이 필요하면 법무사·변호사와 유언을 따로 준비하셔야 합니다. 기억의 예식은 제작과 전달까지를 책임집니다. 영상은 USB에 담아 작은 나무 상자에 넣고, 열면 깨지는 밀랍으로 봉해서 드립니다. 열어 볼 날짜는 상자에 적어 드립니다. 보관과 개봉은 가족이 직접 합니다. 사후 전달·영구 보관은 약속하지 않습니다.</p></details>
   </div>
   <div class="rv d1">
     <h2>찍는 방법도 다릅니다</h2>
@@ -612,7 +612,7 @@ section[id],header[id]{scroll-margin-top:70px}
  document.getElementById('sharebtn').onclick=function(){if(qi<0)pick();var s='[기억의 예식 질문 카드] '+Q[qi][1];var m=document.getElementById('copied');(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){m.textContent='복사했어요. 부모님께 보내 보세요.'},function(){m.textContent=s}) };
 
  // ---------- calculator ----------
- var PR=[[117,130],[260,290],[380,420]],NM=['부모님께 마음 한 통','부모님 인생 한 편','부모님 인생 한 편 + 가족 타임캡슐'],mode=0;
+ var PR=[[117,130],[260,290],[380,420]],NM=['','부모님 인생 한 편','부모님 인생 한 편 + 가족 타임캡슐'],mode=0;
  function won(n){return n.toLocaleString('ko-KR')+'만원'}
  function calc(){
   var p=+document.querySelector('input[name=prod]:checked').value,base=PR[p][mode],lines=[[NM[p]+(mode?' (정가)':' (1차 한정)'),base]],sum=base;
