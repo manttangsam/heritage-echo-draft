@@ -113,7 +113,7 @@ nav a.tel{font-weight:800;color:var(--plum);text-decoration:none;font-size:17px}
 .note{background:#fff6e6;border:1px dashed var(--gold);border-radius:14px;padding:14px 18px;font-size:15.5px;color:#7a5a2a;margin-top:18px}
 
 /* tiers */
-.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px;align-items:stretch}
+.tiers{display:grid;grid-template-columns:repeat(2,1fr);max-width:860px;gap:20px;margin-top:34px;align-items:stretch}
 .tier{background:var(--paper);border:2px solid var(--line);border-radius:24px;padding:32px 26px;display:flex;flex-direction:column;transition:.3s}
 .tier:hover{transform:translateY(-6px)}
 .tier.main{border-color:var(--berry);box-shadow:0 14px 34px rgba(138,85,104,.2);position:relative}
@@ -304,7 +304,7 @@ section[id],header[id]{scroll-margin-top:70px}
   <div class="stats" style="margin-top:30px">
     <div class="stat rv"><b data-n="40">40</b><span>분씩 나눠 촬영<br>(중간에 충분히 쉽니다)</span></div>
     <div class="stat rv d1"><b data-n="20">20</b><span>분 안팎의<br>인터뷰 본편</span></div>
-    <div class="stat rv d2"><b data-n="3">3</b><span>편, 가족이 보내는 영상편지</span></div>
+    <div class="stat rv d2"><b data-n="7">7</b><span>일 동안<br>촬영 원본 전체 내려받기</span></div>
     <div class="stat rv d3"><b data-n="2">2</b><span>번의 무상 수정</span></div>
   </div>
 </div></section>
@@ -320,7 +320,7 @@ section[id],header[id]{scroll-margin-top:70px}
     <div class="it"><time>09:15</time><h3>첫 번째 이야기 (40분)</h3><p>어린 시절, 첫 일터, 가족. 질문은 5~10개만. 눈물이 나시면 5초를 기다립니다.</p></div>
     <div class="it"><time>10:00</time><h3>쉬는 시간</h3><p>간식, 화장실, 창밖 구경. 아무것도 찍지 않는 시간이 가장 중요합니다.</p></div>
     <div class="it"><time>11:00</time><h3>두 번째 이야기 (40분)</h3><p>자녀, 후회와 감사, 그리고 마지막 질문.</p></div>
-    <div class="it"><time>오후</time><h3>가족에게 건네는 편지</h3><p>한 분 한 분께 2~3분씩. 옛 사진도 함께 인수합니다.</p></div>
+    <div class="it"><time>오후</time><h3>가족 영상편지 · 옛 사진</h3><p>가족이 부모님께 드릴 말을 준비해 오셨다면 이때 찍습니다. 옛 사진도 함께 받아 갑니다.</p></div>
   </div>
 </div></section>
 
@@ -372,28 +372,23 @@ section[id],header[id]{scroll-margin-top:70px}
 
 <section id="plans"><div class="wrap">
   <div class="eyebrow">PRODUCTS</div>
-  <h2 class="rv">세 가지로 남길 수 있어요</h2>
+  <h2 class="rv">두 가지로 남길 수 있어요</h2>
   <p class="lead">모든 가격은 부가세 포함, 서울·인천·경기 기준입니다.</p>
   <div class="tiers">
-    <div class="tier rv">
-      <h3>부모님께 마음 한 통</h3><div class="line2">짧은 인터뷰 + 가족 영상편지 · 한 장의 편지처럼 짧지만 끝까지 남는 말씀.</div>
-      <div class="price">130만원</div><div class="fund">1차 한정 모집 117만원</div>
-      <ul><li>방문 촬영 1회(인터뷰 40분)</li><li>본편 6~7분</li><li>가족이 보내는 영상편지 1편</li><li>옛 사진 15장 정리</li><li>링크 + USB 1 · 수정 1회 · 21일</li><li>촬영 원본 전체 내려받기 (1주일)</li></ul>
-      <a class="btn line" href="#calc">견적 내기</a>
-    </div>
-    <div class="tier main rv d1">
+    <div class="tier main rv">
       <h3>부모님 인생 한 편</h3><div class="line2">20분 부모님 인생 인터뷰 영상 · 한 사람의 삶을 그분의 말로.</div>
       <div class="price">290만원</div><div class="fund">1차 한정 모집 260만원</div>
-      <ul><li>방문 촬영 하루(40분 × 2회)</li><li>본편 20분 안팎</li><li>가족이 부모님께 보내는 영상편지 3편</li><li>사진 30장 정리 · 복원 5장</li><li>링크 + USB 2 + 질문·답 요약집</li><li>수정 2회 · 30일</li><li>촬영 원본 전체 내려받기 (1주일)</li></ul>
+      <ul><li>방문 촬영 하루(40분 × 2회)</li><li>본편 20분 안팎</li><li>가족 영상편지를 주시면 함께 담아 드립니다</li><li>사진 30장 정리 · 복원 5장</li><li>링크 + USB 2 + 질문·답 요약집</li><li>수정 2회 · 30일</li><li>촬영 원본 전체 내려받기 (1주일)</li></ul>
       <a class="btn dark" href="#calc">견적 내기</a>
     </div>
-    <div class="tier rv d2">
+    <div class="tier rv d1">
       <h3>부모님 인생 한 편 + 가족 타임캡슐</h3><div class="line2">인생 한 편 + 열어 볼 날을 정해 봉인하는 가족 타임캡슐.</div>
       <div class="price">420만원</div><div class="fund">1차 한정 모집 380만원</div>
-      <ul><li>방문 촬영 하루(40분 × 3회)</li><li>본편 25분 · 가족이 보내는 영상편지 3편</li><li><b>가족 타임캡슐 포함</b></li><li>사진 50장 정리 · 복원 10장</li><li>봉인 USB · 수정 2회 · 40일</li><li>촬영 원본 전체 내려받기 (1주일)</li></ul>
+      <ul><li>방문 촬영 하루(40분 × 3회)</li><li>본편 25분</li><li>가족 영상편지를 주시면 함께 담아 드립니다</li><li><b>가족 타임캡슐 포함</b></li><li>사진 50장 정리 · 복원 10장</li><li>봉인 USB · 수정 2회 · 40일</li><li>촬영 원본 전체 내려받기 (1주일)</li></ul>
       <a class="btn line" href="#calc">견적 내기</a>
     </div>
   </div>
+  <div class="note" style="border-style:solid;font-size:17px">🎁 <b>가족 영상편지는 덤입니다.</b> 자녀·형제가 부모님께 드리는 말을 준비해 오시면 촬영 날 현장에서 찍어 드립니다. 준비가 어려우면 직접 찍어서 보내 주세요. 영상에 함께 담아 드립니다. 추가 비용은 없습니다.</div>
 </div></section>
 
 <section style="background:#fff" id="calc"><div class="wrap">
@@ -403,7 +398,6 @@ section[id],header[id]{scroll-margin-top:70px}
   <div class="calc">
     <div>
       <h4>① 상품</h4>
-      <label class="opt"><input type="radio" name="prod" value="0">부모님께 마음 한 통<span class="p" data-pr="0"></span></label>
       <label class="opt sel"><input type="radio" name="prod" value="1" checked>부모님 인생 한 편<span class="p" data-pr="1"></span></label>
       <label class="opt"><input type="radio" name="prod" value="2">부모님 인생 한 편 + 가족 타임캡슐<span class="p" data-pr="2"></span></label>
       <h4>② 촬영 지역</h4>
@@ -418,7 +412,6 @@ section[id],header[id]{scroll-margin-top:70px}
       <h4>③ 더하고 싶은 것</h4>
       <label class="opt"><input type="checkbox" value="60" data-n="가족 타임캡슐">가족 타임캡슐 (5~10분, 봉인 USB)<span class="p">+60만</span></label>
       <label class="opt"><input type="checkbox" value="15" data-n="사진·테이프 디지털화">사진 100장 스캔 + 테이프 3개<span class="p">+15만</span></label>
-      <label class="opt"><input type="checkbox" value="10" data-n="영상편지 추가">영상편지 1편 추가<span class="p">+10만</span></label>
     </div>
     <div class="total">
       <div class="seg"><button id="m1" class="on">1차 한정 모집가</button><button id="m2">정가</button></div>
