@@ -178,6 +178,16 @@ details p{padding:0 0 18px;font-size:17.5px;color:#5a4650}
 .form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 footer{background:#FFF0D6;color:#6a5760;padding:52px 0 110px;font-size:15.5px;line-height:1.8}
 footer b{color:var(--plum)}
+.story{display:grid;grid-template-columns:1fr;gap:34px;margin-top:30px;align-items:start}
+.story-t p{font-size:clamp(18px,2.2vw,21px);line-height:1.75;color:#4a3a42;margin-bottom:20px}
+.story-t p b{color:var(--plum)}
+.story-t .big{font-size:clamp(21px,2.8vw,26px);font-weight:800;color:#E2603F;line-height:1.5}
+.story-c{background:#FFF6E6;border:1px solid var(--line);border-radius:22px;padding:34px 28px;text-align:center}
+.st-logo{width:150px;height:auto;margin:0 auto 16px;display:block}
+.story-c h3{color:var(--plum);font-size:21px;margin-bottom:10px}
+.story-c p{font-size:17.5px;line-height:1.7;color:#5a4650}
+.story-c small{display:block;margin-top:16px;font-size:14.5px;color:#8a7680;letter-spacing:.02em}
+@media(min-width:860px){.story{grid-template-columns:1.25fr .9fr;gap:48px}}
 .sns{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 22px}
 .sns a{width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid rgba(74,44,62,.18);display:flex;align-items:center;justify-content:center;color:var(--plum);transition:background .2s,color .2s}
 .sns a:hover{background:#E2603F;color:#fff;border-color:#E2603F}
@@ -245,7 +255,7 @@ section[id],header[id]{scroll-margin-top:70px}
 
 <nav id="nav"><div class="wrap">
   <a class="brand" href="#top" aria-label="기억의 예식 Heritage Echo"><svg class="brand-mark" viewBox="0 0 102 78" aria-hidden="true"><path d="M60 38 C54 8 16 8 22 36 C26 58 50 52 60 38Z" fill="#E2603F"/><path d="M60 38 C66 8 104 8 98 36 C94 58 70 52 60 38Z" fill="#FFB830"/><circle cx="60" cy="38" r="13" fill="#4A2C3E"/><path d="M56.5 31.5 L67 38 L56.5 44.5Z" fill="#FFF1E0"/><path d="M54 49 L44 70 L55 65 L60 72 L61 51Z" fill="#E2603F"/><path d="M66 49 L76 70 L65 65 L60 72 L59 51Z" fill="#FFB830"/></svg><span class="brand-t">기억의 예식<small>HERITAGE ECHO</small></span></a>
-  <div class="menu" aria-label="주요 메뉴"><a href="#day">촬영 과정</a><a href="#sample">샘플 영상</a><a href="#plans">상품 안내</a><a href="#faq">자주 묻는 질문</a><a href="#apply">상담 신청</a></div>
+  <div class="menu" aria-label="주요 메뉴"><a href="#day">촬영 과정</a><a href="#sample">샘플 영상</a><a href="#plans">상품 안내</a><a href="#story">우리 이야기</a><a href="#faq">자주 묻는 질문</a><a href="#apply">상담 신청</a></div>
   <div class="nr">
     <a class="tel" href="tel:05000000000">050-0000-0000</a>
   </div>
@@ -452,6 +462,25 @@ section[id],header[id]{scroll-margin-top:70px}
     <div class="rv"><b>환불 기준을 미리 공개</b><p>촬영 전에는 전액, 이후에는 진행 단계에 따라 정해 둔 비율로 환불합니다. 건강이 나빠지셔도 걱정하지 마세요.</p></div>
     <div class="rv d1"><b>수정 기회 2회</b><p>가족이 함께 보시고 고칠 곳을 알려주세요. 잘못된 자막이나 이름은 무상입니다.</p></div>
     <div class="rv d2"><b>사진은 소중히</b><p>옛 사진은 스캔·복원 후 원본 그대로 돌려드립니다. 이중 백업합니다.</p></div>
+  </div>
+</div></section>
+
+<section id="story"><div class="wrap">
+  <div class="eyebrow">OUR STORY</div>
+  <h2 class="rv">엄마에게도 스무 살이 있었습니다</h2>
+  <div class="story">
+    <div class="story-t rv">
+      <p>엄마가 좋아하는 반찬은 압니다. 그런데 스무 살에 무엇이 되고 싶었는지는 모릅니다. <b>물어본 적이 없어서입니다.</b></p>
+      <p>마주 앉으면 쑥스럽고, 무엇부터 물어야 할지도 모릅니다. 그래서 저희가 댁으로 찾아가 대신 여쭙니다. 그 목소리와 표정을 20분 영상 한 편으로 만들어 드립니다.</p>
+      <p>결혼에는 예식이 있습니다. 그런데 한 사람이 살아온 인생에 박수를 보내는 자리는 없습니다. 가족이 모여 영상을 함께 보는 그 저녁을, 저희는 예식이라 부릅니다.</p>
+      <p class="big">감사와 박수는<br>들으실 수 있을 때 드리세요.</p>
+    </div>
+    <div class="story-c rv d1">
+      <svg class="st-logo" viewBox="0 0 102 78" aria-hidden="true"><path d="M60 38 C54 8 16 8 22 36 C26 58 50 52 60 38Z" fill="#E2603F"/><path d="M60 38 C66 8 104 8 98 36 C94 58 70 52 60 38Z" fill="#FFB830"/><circle cx="60" cy="38" r="13" fill="#4A2C3E"/><path d="M56.5 31.5 L67 38 L56.5 44.5Z" fill="#FFF1E0"/><path d="M54 49 L44 70 L55 65 L60 72 L61 51Z" fill="#E2603F"/><path d="M66 49 L76 70 L65 65 L60 72 L59 51Z" fill="#FFB830"/></svg>
+      <h3>로고는 선물에 묶는 리본입니다</h3>
+      <p>부모님의 이야기를 예쁘게 포장해서 선물로 드린다는 뜻입니다. 리본을 풀면 영상이 시작됩니다.</p>
+      <small>Heritage Echo · 부모님의 이야기가 자녀에게, 다시 손주에게</small>
+    </div>
   </div>
 </div></section>
 
