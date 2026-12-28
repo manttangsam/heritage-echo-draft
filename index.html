@@ -105,6 +105,7 @@ nav a.tel{font-weight:800;color:var(--plum);text-decoration:none;font-size:17px}
 .samples{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
 .sample{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .sample .v{aspect-ratio:16/10;background:linear-gradient(135deg,#d9cdbf,#bfae9b);display:flex;align-items:center;justify-content:center;color:#6b5a4c;font-weight:700;font-size:15px;position:relative}
+.sample video{width:100%;aspect-ratio:16/9;display:block;background:#000}
 .sample .v:after{content:"";position:absolute;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.85)}
 .sample .v:before{content:"";position:absolute;z-index:1;margin-left:6px;border-left:17px solid var(--plum);border-top:11px solid transparent;border-bottom:11px solid transparent}
 .sample .t{padding:16px 18px}
@@ -363,11 +364,11 @@ section[id],header[id]{scroll-margin-top:70px}
   <h2 class="rv">이런 영상이 됩니다</h2>
   <p class="lead">아래 세 편은 AI로 만든 예시 영상입니다. 등장인물과 사연은 모두 가상입니다. 실제 촬영 영상은 허락해 주신 분의 것만, 시범 촬영 뒤에 올립니다.</p>
   <div class="samples">
-    <div class="sample rv"><div class="v">예시 영상 1 (준비 중)</div><div class="t"><b>자녀 셋을 키운 어머니</b><span>AI 예시 · 2분 30초</span></div></div>
+    <div class="sample rv"><video controls playsinline preload="none" poster="video/sample-mother.jpg" src="video/sample-mother.mp4"></video><div class="t"><b>자녀 셋을 키운 어머니</b><span>AI 예시 · 1분 30초</span></div></div>
     <div class="sample rv d1"><div class="v">예시 영상 2 (준비 중)</div><div class="t"><b>그 시절로 돌아가고 싶으세요?</b><span>AI 예시 · 1분 30초</span></div></div>
-    <div class="sample rv d2"><div class="v">예시 영상 3 (준비 중)</div><div class="t"><b>아버지의 청년 시절</b><span>AI 예시 · 2분 30초</span></div></div>
+    <div class="sample rv d2"><div class="v">예시 영상 3 (준비 중)</div><div class="t"><b>아버지의 청년 시절</b><span>AI 예시 · 1분 30초</span></div></div>
   </div>
-  <div class="note">⚠ 시안 단계입니다. 예시 영상은 만드는 중입니다. 시범 촬영(2027년 1월) 뒤에는 공개 동의를 받은 실제 영상으로 바꿉니다.</div>
+  <div class="note">⚠ 시안 단계입니다. 예시 영상 2·3은 만드는 중입니다. 시범 촬영(2027년 1월) 뒤에는 공개 동의를 받은 실제 영상으로 바꿉니다.</div>
 </div></section>
 
 <section id="plans"><div class="wrap">
